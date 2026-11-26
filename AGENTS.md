@@ -1,4 +1,4 @@
-# CLAUDE.md — Netrek Client COW
+# AGENTS.md — Netrek Client COW
 
 Guidance for AI assistants working with the maintainer on this repository:
 how the maintainer works, rules for the project, and things about the code
@@ -59,7 +59,7 @@ that are not obvious from reading it.  This file is not listed in
 - Work on the X11 backend unless asked otherwise.  The SDL2 backend came
   from merged patches; keep it building, but do not make it the default.
   Say when a change to `Wlib.h` behaviour is made in only one backend.
-- Add new files that belong in a release to `manifest`.  `CLAUDE.md` and
+- Add new files that belong in a release to `manifest`.  `AGENTS.md` and
   `sdl2-theory-of-operation.md` were contributed, and are deliberately left
   out.
 - Releases are built on Ubuntu 24.04.  Keep the build working, and free of
